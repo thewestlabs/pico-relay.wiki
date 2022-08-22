@@ -14,4 +14,4 @@ The fully assembled PCB contains the following components:
 - Battery holder for CR1220 Lithium coin cell battery
 - Female headers for optional I2C display
 - Female headers for optional UART Bluetooth module ([amazon](https://www.amazon.com/dp/B074VXZ1XZ))
-- Example program to read voltage/time and toggle relay
+- Example program to read voltage/time and toggle relay ([github](https://github.com/thewestlabs/pico-relay))
