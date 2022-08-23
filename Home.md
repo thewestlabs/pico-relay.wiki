@@ -15,3 +15,5 @@ The fully assembled PCB contains the following components:
 - Female headers for optional I2C display
 - Female headers for optional UART Bluetooth module ([amazon link](https://www.amazon.com/dp/B074VXZ1XZ))
 - [Example program](https://github.com/thewestlabs/pico-relay) to read voltage/time and toggle relay
+
+<img width="637" alt="Screen Shot 2022-08-23 at 1 08 18 PM" src="https://user-images.githubusercontent.com/111796612/186275580-66ab4af0-fa9c-4ef0-b9e9-d11faa3626ab.png">
