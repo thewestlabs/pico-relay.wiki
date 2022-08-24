@@ -4,18 +4,23 @@ DIY Programmable relay with voltage sensor and real time clock for Raspberry Pi 
 
 <IMG height="400px" alt="Pico Relay PCB" src="https://github.com/thewestlabs/pico-relay/blob/main/Pico%20Relay%20V2.2.png" />
 
+### Components
 
-## Whats included?
-The fully assembled PCB contains the following components:
-
-- Relay (Max 6A 220V/110V AC, 6A 30VDC)
+- 5V Relay (Can handle max 6A 220V/110V AC, 6A 30VDC)
 - Female headers for Raspberry Pi Pico
 - Genuine Maxim DS3231MZ+TRL RTC chip
 - Battery holder for CR1220 Lithium coin cell battery
-- Female headers for optional I2C display
-- Female headers for optional UART Bluetooth module ([amazon link](https://www.amazon.com/dp/B074VXZ1XZ))
-- [Example program](https://github.com/thewestlabs/pico-relay) to read voltage/time and toggle relay
+- Female headers for optional I2C display & UART Bluetooth module ([amazon link](https://www.amazon.com/dp/B074VXZ1XZ))
 
+| Component      | Pin Number |
+| ----------- | ----------- |
+| Relay      | GP2       |
+| Voltage Sensor   | GP26   (ADC multiplier: 10)     |
+| RTC DS3231   | Channel: 1, SDA: GP10, SCL: GP11        |
+| I2C OLED Display   | Channel: 0, SDA: GP4, SCL:GP5        |
+| UART BLE Module  | Channel: 0, TX: GP12, RX:GP13        |
+
+### PCB Layout
 <img width="600" alt="Screen Shot 2022-08-23 at 4 32 37 PM" src="https://user-images.githubusercontent.com/111796612/186284995-2961c0e3-198d-4e29-92cb-1d34baed0439.png">
 
 
