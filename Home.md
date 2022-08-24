@@ -27,3 +27,4 @@ DIY Programmable relay with voltage sensor and real time clock for Raspberry Pi 
 
 PCB dimensions are 90mm x 60mm (3.54" x 2.36")
 
+<a href="https://www.tindie.com/stores/westlabs/?ref=offsite_badges&utm_source=sellers_cyrils&utm_medium=badges&utm_campaign=badge_small"><img src="https://d2ss6ovg47m0r5.cloudfront.net/badges/tindie-smalls.png" alt="I sell on Tindie" width="200" height="55"></a>
