@@ -15,12 +15,15 @@ DIY Programmable relay with voltage sensor and real time clock for Raspberry Pi 
 | Component      | Pin Number |
 | ----------- | ----------- |
 | Relay      | GP2       |
-| Voltage Sensor   | GP26   (ADC multiplier: 10)     |
+| ADC Voltage Sensor   | GP26   (voltage divider = 1:10)     |
 | RTC DS3231   | Channel: 1, SDA: GP10, SCL: GP11        |
 | I2C OLED Display   | Channel: 0, SDA: GP4, SCL:GP5        |
 | UART BLE Module  | Channel: 0, TX: GP12, RX:GP13        |
 
 ### PCB Layout
+
+
 <img width="600" alt="Screen Shot 2022-08-23 at 4 32 37 PM" src="https://user-images.githubusercontent.com/111796612/186284995-2961c0e3-198d-4e29-92cb-1d34baed0439.png">
 
+PCB dimensions are 90mm x 60mm (3.54" x 2.36")
 
